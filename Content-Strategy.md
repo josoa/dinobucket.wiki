@@ -5,4 +5,5 @@ Each piece will have
 
 * description
 * thumbnail 
+* full size imgs
 
